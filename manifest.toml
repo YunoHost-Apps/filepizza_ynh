@@ -7,7 +7,7 @@ name = "FilePizza"
 description.en = "Peer-to-peer file transfers in your browser"
 description.fr = "Transferts de fichiers pair-à-pair dans votre navigateur"
 
-version = "2026.11.28~ynh1"
+version = "2026.11.30~ynh1"
 
 maintainers = []
 
@@ -44,8 +44,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/kern/filepizza/archive/f3f73de840d58d39f5d063c8d5b880f213d58ab2.tar.gz"
-    sha256 = "bd9c87ae8a63afaf562ed976e870057d6e17d839a850927166a2c42909c20140"
+    url = "https://github.com/kern/filepizza/archive/714aa8f22131896aaccc81d0e506d6a6e653b217.tar.gz"
+    sha256 = "e63bdd93dba87458906043dab34a2624e45637a8e17207398e709679d5ecc0f5"
     autoupdate.upstream = "https://github.com/kern/filepizza"
     autoupdate.strategy = "latest_github_commit"
 
